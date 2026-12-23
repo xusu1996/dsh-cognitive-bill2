@@ -1,0 +1,45 @@
+{
+  "name": "dsh-cognitive-bill2",
+  "version": "0.1.0-beta.5",
+  "type": "module",
+  "description": "认知账单2 · 按事情串起多次对话里的意图、判断、行动和现实反馈，可沿原话回查。",
+  "author": "徐宿 · Xusu",
+  "engines": {
+    "dsh": "^0.4.0-alpha.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "*.js",
+    "index.html",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale",
+    "README.md",
+    "SPEC.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "platforms": [
+        "darwin"
+      ]
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "homepage": "https://github.com/xusu1996/dsh-cognitive-bill2#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xusu1996/dsh-cognitive-bill2.git"
+  }
+}
